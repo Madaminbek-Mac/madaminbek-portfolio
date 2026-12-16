@@ -1,0 +1,26 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+wp-config.php
+auth.json
+*.pem
+*.key
+*.p12
+*.sql
+*.sql.gz
+
+# WordPress runtime and backups
+wp-content/cache/
+wp-content/upgrade/
+wp-content/updraft/
+wp-content/debug.log
+backups/
+*.log
+
+# Dependencies and local files
+node_modules/
+vendor/
+.DS_Store
+.idea/
+.vscode/
